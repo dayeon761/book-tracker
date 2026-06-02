@@ -64,4 +64,3 @@ class Storage:
         if 0 <= index < len(books):
             return books[index]
         return None
-EOF
